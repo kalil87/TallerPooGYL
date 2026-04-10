@@ -4,14 +4,15 @@ package org.example;
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
-
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
-        }
+        Persona persona1 = new Persona();
+        persona1.nombre = "Juan Gomez";
+        persona1.edad = 30;
+        persona1.tel = 1533332566;
+        persona1.direccion = "Jujuy 1500";
+        persona1.puedeVolar = true;
+        persona1.puedeSaltar = true;
+        persona1.puedeMagia = false;
+        persona1.mostrarDatosPersonales();
+        persona1.mostrarTodasLasHabilidades();
     }
 }
